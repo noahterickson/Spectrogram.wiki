@@ -1,5 +1,5 @@
 Welcome to the Spectragram wiki!
 
 Team Members:
-* [Noah Erickson](noahterickson.github.io)
+* [Noah Erickson](http://noahterickson.github.io)
 * Dario Morote
