@@ -12,11 +12,11 @@ The Spectrograms code is formatted as a MATLAB function. It first initializes au
 
 **  Spectrogram Screenshots
 *Music*
-[[https://github.com/noahterickson/Spectrogram/blob/master/Spectrogram_ex_song.png]]
+[[https://github.com/noahterickson/Spectrogram/blob/master/wikiimages/Spectrogram_ex_song.png]]
 
 *Frequency Sweep*
-[[https://github.com/noahterickson/Spectrogram/blob/master/frequency_sweep.png]]
+[[https://github.com/noahterickson/Spectrogram/blob/master/wikiimages/frequency_sweep.png]]
 
 *[[https://www.youtube.com/watch?v=M9xMuPWAZW8][Aphex Twin - Equation]]*
-[[https://github.com/noahterickson/Spectrogram/blob/master/aphextwin_equation.png]]
+[[https://github.com/noahterickson/Spectrogram/blob/master/wikiimages/aphextwin_equation.png]]
 
