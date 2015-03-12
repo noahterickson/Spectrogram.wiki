@@ -6,9 +6,9 @@ The Spectrograms code is formatted as a MATLAB function. It first initializes au
 
 **  Team Members
 
-*[[noahterickson.github.io][Noah Erickson]]*
++ [[noahterickson.github.io][Noah Erickson]]
 
-*Dario Morote*
++ Dario Morote
 
 **  Spectrogram Screenshots
 *Music*
