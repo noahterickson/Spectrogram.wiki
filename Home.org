@@ -1,5 +1,10 @@
 Welcome to the Spectrogram wiki! This MATLAB project was created for Dr. McNames Fourier Analysis course at Portland State University in the Winter term of 2015.
 
+* Team Members
+
+*[[noahterickson.github.io][Noah Erickson]]*
+
+*Dario Morote*
 
 * Spectrogram Screenshots
 *Music*
@@ -10,6 +15,4 @@ Welcome to the Spectrogram wiki! This MATLAB project was created for Dr. McNames
 
 *[Aphex Twin - Equation](https://www.youtube.com/watch?v=M9xMuPWAZW8)*
 [[https://github.com/noahterickson/Spectrogram/blob/master/aphextwin_equation.png]]
-Team Members:
-* [Noah Erickson](http://noahterickson.github.io)
-* Dario Morote
+
