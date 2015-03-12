@@ -1,0 +1,15 @@
+Welcome to the Spectrogram wiki! This MATLAB project was created for Dr. McNames Fourier Analysis course at Portland State University in the Winter term of 2015.
+
+
+* Spectrogram Screenshots
+*Music*
+[[https://github.com/noahterickson/Spectrogram/blob/master/Spectrogram_ex_song.png]]
+
+*Frequency Sweep*
+[[https://github.com/noahterickson/Spectrogram/blob/master/frequency_sweep.png]]
+
+*[Aphex Twin - Equation](https://www.youtube.com/watch?v=M9xMuPWAZW8)*
+[[https://github.com/noahterickson/Spectrogram/blob/master/aphextwin_equation.png]]
+Team Members:
+* [Noah Erickson](http://noahterickson.github.io)
+* Dario Morote
