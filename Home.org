@@ -13,6 +13,6 @@ Welcome to the Spectrogram wiki! This MATLAB project was created for Dr. McNames
 *Frequency Sweep*
 [[https://github.com/noahterickson/Spectrogram/blob/master/frequency_sweep.png]]
 
-*[Aphex Twin - Equation](https://www.youtube.com/watch?v=M9xMuPWAZW8)*
+*[[https://www.youtube.com/watch?v=M9xMuPWAZW8][Aphex Twin - Equation]]*
 [[https://github.com/noahterickson/Spectrogram/blob/master/aphextwin_equation.png]]
 
