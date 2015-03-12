@@ -1,4 +1,4 @@
 In the future I would like to integrate the following features into the Spectrogram project.
 + Add different window types with GUI (hanning, blackman, etc...)
 + Add different plot types with GUI (power, log, squared, etc...)
-+ Create an Android wear app
++ Port as an Android wear app
