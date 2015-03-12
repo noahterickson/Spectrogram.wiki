@@ -1,6 +1,6 @@
 Welcome to the Spectrogram wiki! This MATLAB project was created for Dr. McNames Fourier Analysis course at Portland State University in the Winter term of 2015.
 
-** How it works
+** How It Works
 
 The Spectrograms code is formatted as a MATLAB function. It first initializes audio input through the sound card via the audiorecorder() function built in to the Digital Signal Processing toolbox. A loop is then executed until the user chooses to end it. The loop initializes an array that gets data from the audiorecorder function in small sections, referred to as a 'hop'.
 
